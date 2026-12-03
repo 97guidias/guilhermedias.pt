@@ -61,12 +61,12 @@ main{min-height:100vh}
 /* ---- home ---- */
 .h-intro{position:fixed;z-index:30;top:calc(env(safe-area-inset-top,0px) + var(--g) + 26px);right:max(var(--g),env(safe-area-inset-right,0px));width:min(300px,24vw)}
 .h-intro p+p{margin-top:1.2em}
-.names{position:fixed;z-index:20;left:max(var(--g),env(safe-area-inset-left,0px));top:50%;transform:translateY(calc(-1 * var(--ny,0px)));list-style:none;margin:0;padding:0;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.names button{color:var(--mute);display:block;line-height:1.2;transition:color .2s}
+.names{position:fixed;z-index:20;left:max(var(--g),env(safe-area-inset-left,0px));top:50%;width:min(190px,13vw);transform:translateY(calc(-1 * var(--ny,0px)));list-style:none;margin:0;padding:0;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.names button{color:var(--mute);display:block;line-height:1.2;transition:color .2s;margin-bottom:2px}
 .names button:hover{color:var(--mute2)}
 .names .on button{color:var(--ink)}
 .meta{position:fixed;z-index:20;top:50%;transform:translateY(-50%);pointer-events:none;white-space:nowrap}
-.meta.l{left:15%}
+.meta.l{right:calc(50% + var(--sw) * .875 + 45px + 18px);text-align:right}
 .meta.r{right:max(var(--g),env(safe-area-inset-right,0px));text-align:right}
 .brk{position:fixed;z-index:15;top:50%;left:50%;width:calc(var(--sw) * 1.75 + 90px);height:calc(var(--sw) * .62);transform:translate(-50%,-50%);pointer-events:none;display:flex;justify-content:space-between}
 .brk svg{height:100%;width:auto}

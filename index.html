@@ -65,9 +65,9 @@ main{min-height:100vh}
 .names button{color:var(--mute);display:block;line-height:1.2;transition:color .2s;margin-bottom:2px}
 .names button:hover{color:var(--mute2)}
 .names .on button{color:var(--ink)}
-.meta{position:fixed;z-index:20;top:50%;transform:translateY(-50%);pointer-events:none;white-space:nowrap}
-.meta.l{right:calc(50% + var(--sw) * .875 + 45px + 18px);text-align:right}
-.meta.r{right:max(var(--g),env(safe-area-inset-right,0px));text-align:right}
+.meta{position:fixed;z-index:20;top:50%;transform:translateY(-50%);pointer-events:none;white-space:normal;text-wrap:balance}
+.meta.l{right:calc(50% + var(--sw) * .875 + 63px);max-width:calc(50% - var(--sw) * .875 - 63px - min(190px,13vw) - 36px);text-align:right}
+.meta.r{left:calc(50% + var(--sw) * .875 + 63px);right:max(var(--g),env(safe-area-inset-right,0px));text-align:right}
 .brk{position:fixed;z-index:15;top:50%;left:50%;width:calc(var(--sw) * 1.75 + 90px);height:calc(var(--sw) * .62);transform:translate(-50%,-50%);pointer-events:none;display:flex;justify-content:space-between}
 .brk svg{height:100%;width:auto}
 .strip{position:relative;z-index:16;width:var(--sw);margin:0 auto;padding:calc(50vh - var(--sw) / 3) 0 calc(50vh - var(--sw) / 3)}
